@@ -69,11 +69,16 @@ if ($search !== '') {
                 htmlspecialchars($image, ENT_QUOTES, 'UTF-8') .
                 '" alt="' .
                 htmlspecialchars($artist['name'], ENT_QUOTES, 'UTF-8') .
+                
                 '" style="width: 250px;">';
 
             echo '<br>' . htmlspecialchars($artist['name']);
-
-            echo '</a>';
+            if ($artist['rating'] !== null and $artist['rating'] !== '0') {
+                echo '<br>Rating: ' . htmlspecialchars($artist['rating']);
+            } else {
+               
+            }
+                    echo '</a>';
 
             echo '</li>';
         }
