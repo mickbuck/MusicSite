@@ -38,6 +38,13 @@ h1  {
 
 }
 
+h2  {
+      text-align: center;
+      align-items: center;
+      color: whitesmoke;
+
+}
+
 a{ 
       color: whitesmoke;
       text-decoration: none;
