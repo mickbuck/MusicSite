@@ -42,7 +42,7 @@ if (isset($_POST['update'])) {
 
 <head>
     <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-    <title><?php echo $artname['name']; ?></title>
+    <title>Edit Artist</title>
     <link rel="stylesheet" href="../css/style.css">
 </head>
 
